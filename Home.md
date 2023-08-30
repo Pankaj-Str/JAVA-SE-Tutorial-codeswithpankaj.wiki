@@ -22,7 +22,7 @@ Java Flow Control
     Java break Statement
     Java continue Statement
 
-Java Arrays
+[Arrays](https://github.com/Pankaj-Str/Learn-JAVA-SE/wiki/Arrays)
 
     Java Arrays
     Multidimensional Array
